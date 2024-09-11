@@ -42,7 +42,7 @@ Para começar, é importante entender o que são as duas ferramentas utilizadas 
 
 Esse desenho que fiz no excalidraw explica bem o funcionamento de maneira resumida:
 
-![Etapas do git e github.png](imagens/EtapasDoGitEGithub.png)
+![image](https://github.com/user-attachments/assets/e3d38493-fdab-4903-9130-ef148dfeba29)
 
 - Primeiro um novo repositório é criado localmente com o comando **git init** pelo git ou lá no site do github de maneira remota.
 	- O git pode ser instalado [aqui](https://git-scm.com/download/win). 
